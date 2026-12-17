@@ -127,6 +127,7 @@ export module [
 
         inputs: (string? str)? -> @[str][
             ensure -> is? [:string] str
+            ensure -> not? empty? str
             str
         ]
 
